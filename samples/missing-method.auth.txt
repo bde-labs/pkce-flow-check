@@ -1,0 +1,1 @@
+https://auth.example.com/authorize?response_type=code&client_id=demo-client-7f3a&redirect_uri=https%3A%2F%2Fapp.example.com%2Fcallback&state=Lm2Q8vXk4TzR9wNc1HbYpA&code_challenge=47FeYoYiLAE4H1ueLMHj_jlv1JsuxvQF3L3P-w5cBYs
