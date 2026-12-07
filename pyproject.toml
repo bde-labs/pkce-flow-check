@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pkce-flow-check"
+version = "0.1.0"
+description = "Offline PKCE checker for saved OAuth requests: S256 recomputation, downgrade, plain default and reused challenges."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["oauth", "oauth2", "pkce", "rfc7636", "rfc9700", "security", "cli", "linter"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+pkce-flow-check = "pkce_flow_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/pkce-flow-check"
+Repository = "https://github.com/bde-labs/pkce-flow-check"
+Issues = "https://github.com/bde-labs/pkce-flow-check/issues"
+
+[tool.setuptools]
+packages = ["pkce_flow_check"]
